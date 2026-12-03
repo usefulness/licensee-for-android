@@ -13,8 +13,8 @@ class ConventionsPlugin : Plugin<Project> {
         pluginManager.withPlugin("org.jetbrains.kotlin.jvm") {
             extensions.configure(KotlinJvmProjectExtension::class.java) { kotlin ->
                 kotlin.jvmToolchain(libs.findVersion("java-compilation").get().requiredVersion.toInt())
-                kotlin.compilerOptions.apiVersion.set(KotlinVersion.KOTLIN_2_1)
-                kotlin.compilerOptions.languageVersion.set(KotlinVersion.KOTLIN_2_1)
+                kotlin.compilerOptions.apiVersion.set(KotlinVersion.KOTLIN_2_2)
+                kotlin.compilerOptions.languageVersion.set(KotlinVersion.KOTLIN_2_2)
             }
         }
 
